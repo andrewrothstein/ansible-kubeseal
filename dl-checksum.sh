@@ -33,4 +33,10 @@ dl_ver() {
     dl $ver windows amd64
 }
 
-dl_ver ${1:-0.29.0}
+dl_ver 0.30.0
+dl_ver 0.31.0
+dl_ver 0.32.0
+dl_ver 0.32.1
+dl_ver 0.32.2
+dl_ver 0.33.0
+dl_ver ${1:-0.33.1}
