@@ -1,42 +1,48 @@
 #!/usr/bin/env sh
-DIR=~/Downloads
+set -eu
 MIRROR=https://github.com/bitnami-labs/sealed-secrets/releases/download
 
+# https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.17.3/sealed-secrets_0.17.3_checksums.txt
 # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.17.3/kubeseal-0.17.3-linux-amd64.tar.gz
+
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
 
 dl()
 {
-    local ver=$1
-    local os=$2
-    local arch=$3
-    local archive_type=${4:-tar.gz}
+    local ver="$1"
+    local lchecksums="$2"
+    local os="$3"
+    local arch="$4"
+    local archive_type="${5:-tar.gz}"
     local platform="${os}-${arch}"
     local file="kubeseal-${ver}-${platform}.${archive_type}"
-    local lfile=$DIR/$file
-    local url=$MIRROR/v$ver/$file
-    if [ ! -e $lfile ];
-    then
-        curl -sSLf -o $lfile $url
+    local url="${MIRROR}/v${ver}/${file}"
+    local sum
+    # exact filename match: "<hash>  <file>"
+    sum=$(awk -v f="$file" '$2 == f || $2 == "*" f {print $1}' "$lchecksums")
+    if ! printf '%s' "$sum" | grep -Eqx '[0-9a-f]{64}'; then
+        echo "ERROR: no valid sha256 for ${file} in ${lchecksums##*/} (got '${sum}')" >&2
+        exit 1
     fi
-    printf "    # %s\n" $url
-    printf "    %s: sha256:%s\n" $platform $(sha256sum $lfile | awk '{print $1}')
+    printf "    # %s\n" "$url"
+    printf "    %s: sha256:%s\n" "$platform" "$sum"
 }
 
 dl_ver() {
-    local ver=$1
-    printf "  '%s':\n" $ver
-    dl $ver darwin amd64
-    dl $ver darwin arm64
-    dl $ver linux amd64
-    dl $ver linux arm
-    dl $ver linux arm64
-    dl $ver windows amd64
+    local ver="$1"
+    local lchecksums="${DIR}/sealed-secrets_${ver}_checksums.txt"
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" \
+         "${MIRROR}/v${ver}/sealed-secrets_${ver}_checksums.txt"
+    printf "  '%s':\n" "$ver"
+    dl "$ver" "$lchecksums" darwin amd64
+    dl "$ver" "$lchecksums" darwin arm64
+    dl "$ver" "$lchecksums" linux amd64
+    dl "$ver" "$lchecksums" linux arm
+    dl "$ver" "$lchecksums" linux arm64
+    dl "$ver" "$lchecksums" windows amd64
 }
 
-dl_ver 0.30.0
-dl_ver 0.31.0
-dl_ver 0.32.0
-dl_ver 0.32.1
-dl_ver 0.32.2
-dl_ver 0.33.0
-dl_ver ${1:-0.33.1}
+for v in "${@:-0.41.2}"; do
+    dl_ver "$v"
+done

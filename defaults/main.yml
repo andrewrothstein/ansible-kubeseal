@@ -1,6 +1,6 @@
 ---
 # defaults file for kubeseal
-kubeseal_ver: 0.33.1
+kubeseal_ver: 0.41.2
 kubeseal_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -422,3 +422,276 @@ kubeseal_checksums:
     linux-arm64: sha256:617b26f9f641e602fb5db83f00fa79e02554f519ac0ee5ae5e10f009f515ac71
     # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.33.1/kubeseal-0.33.1-windows-amd64.tar.gz
     windows-amd64: sha256:051ae2e7fe671543e044a8b5afc18d7036cefea1af5616a474c92b4404c96fcc
+  '0.34.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.34.0/kubeseal-0.34.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:e449e44ce024dea3cec6e617693c82fc2be090aafa04dcacfe83b30fad0d6ed1
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.34.0/kubeseal-0.34.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:c13a71c03cce62a233b9dfb641f45c5d04964a1d1a923c82f51a078e039e04ca
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.34.0/kubeseal-0.34.0-linux-amd64.tar.gz
+    linux-amd64: sha256:02500fbcbb3c751226f1623378827157292d78fb86f31edf222eed2abeb9d4f3
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.34.0/kubeseal-0.34.0-linux-arm.tar.gz
+    linux-arm: sha256:8ab312a2e8d7715cbaaefae5722aaab27cc12bd6f0142f7b23328162963c7a6c
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.34.0/kubeseal-0.34.0-linux-arm64.tar.gz
+    linux-arm64: sha256:a3aa9c7bdc49e58b4d38e11dd974d2dc07439218b2ca3084771167c9354eb394
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.34.0/kubeseal-0.34.0-windows-amd64.tar.gz
+    windows-amd64: sha256:9d1fb06c76586515487f31f6d25556ee5aa33cbe9a8579499a478de773d316b4
+  '0.35.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.35.0/kubeseal-0.35.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:c72d6c5f18e6a83bd28cca3e77ebe0dce5225b2ed0a169d8e3f45c8b1551476d
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.35.0/kubeseal-0.35.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:2493504db6623428b1fb10f196e1b53e7f412fe4a017d282003191c7022047ad
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.35.0/kubeseal-0.35.0-linux-amd64.tar.gz
+    linux-amd64: sha256:a34e855d7a52992a093701f7bf5c65d9768a52a4e2c9159d686def742b2c9875
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.35.0/kubeseal-0.35.0-linux-arm.tar.gz
+    linux-arm: sha256:57af490d27c7f21a89b2ee2c2b22167b2547ee2eda1b5c506718808e9741b48e
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.35.0/kubeseal-0.35.0-linux-arm64.tar.gz
+    linux-arm64: sha256:378e37bf24c1f04f25f1856e52943df1c1abe427deb1f5275b3e27f013897bf8
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.35.0/kubeseal-0.35.0-windows-amd64.tar.gz
+    windows-amd64: sha256:244f9d769f18233e71eb8c29ecf4ba87eb8e3896e5cf70c3bef80e8a6b7b4780
+  '0.36.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.0/kubeseal-0.36.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:685b765bc90a23b644abe239ee35f03d45cb98511844a67b3a187bf14e97dab5
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.0/kubeseal-0.36.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:56952833daee4d8f2bf2f6f967712d93c415615bf24fc729fd2494b90f040783
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.0/kubeseal-0.36.0-linux-amd64.tar.gz
+    linux-amd64: sha256:c0e6f37dae3b8c7538b4d46fe1fb624ca58d9d823bd5dfdd7c8c4d3d626bf5f7
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.0/kubeseal-0.36.0-linux-arm.tar.gz
+    linux-arm: sha256:653a464c21338cea034b7930b6ec6f63811a7878f1e2e4d59446e7e7718db25a
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.0/kubeseal-0.36.0-linux-arm64.tar.gz
+    linux-arm64: sha256:22e6739b8e5019560e4ec1ee7fbdaa6185c5d38bc6a2c59c7d5b07bac621413b
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.0/kubeseal-0.36.0-windows-amd64.tar.gz
+    windows-amd64: sha256:b1651a6fca45aa96f1922c054707b6fca734550b143ad1d67c97bfb30a4a93eb
+  '0.36.1':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.1/kubeseal-0.36.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:fcaa3789fe67d18540ede711f76fd800f143dc0c1aa8137081c05e5d6b5ff932
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.1/kubeseal-0.36.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:297b3e99084eea1df078fe060dd90b539a3785e88fb41e96ab5ff87ed784b789
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.1/kubeseal-0.36.1-linux-amd64.tar.gz
+    linux-amd64: sha256:1c47a0042be8d79e13261073d58c717611efd999d6af71d07a07010580dc40c6
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.1/kubeseal-0.36.1-linux-arm.tar.gz
+    linux-arm: sha256:9437e9ebc9d1801caa6aaacfe2041554d72d3c2dbde85ceaab6b2b3204260b75
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.1/kubeseal-0.36.1-linux-arm64.tar.gz
+    linux-arm64: sha256:568094081b77b14db9990c681e7fd78ed51eecf0d16274a6bf6c2fb3f76f64e9
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.1/kubeseal-0.36.1-windows-amd64.tar.gz
+    windows-amd64: sha256:f9bc1b34c6162ebf3d8153a574ca9fa894732b230898c2d47807e14c15ac0de5
+  '0.36.2':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.2/kubeseal-0.36.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:3a300e0a5370238efd8b0cb3ad6ab31c64b1d2f53ba1ad0191222e369c07b861
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.2/kubeseal-0.36.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:dc2ae4eade6c87a97e974fef075eddbc609ecfddd2ba11d463e1f69552432f61
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.2/kubeseal-0.36.2-linux-amd64.tar.gz
+    linux-amd64: sha256:9114e5158e7f5445c4f168714fa1aac26b754ebd4b2407b98dcdf61bda248564
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.2/kubeseal-0.36.2-linux-arm.tar.gz
+    linux-arm: sha256:671f10f51425579e3ff6eacba1fc4b8c3a7c8a716746ee30f55a07d532ea5728
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.2/kubeseal-0.36.2-linux-arm64.tar.gz
+    linux-arm64: sha256:dd4fe0b64b794de8c4d915ab56e6ef914e503ab09fe319464259f582eb977cb6
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.2/kubeseal-0.36.2-windows-amd64.tar.gz
+    windows-amd64: sha256:479418b36ed3f42edbd270ee3083a43d61039a22e11579eb98438d3bfff3cff8
+  '0.36.3':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.3/kubeseal-0.36.3-darwin-amd64.tar.gz
+    darwin-amd64: sha256:ad000f91cc52b1b87f5b84d9b056fba13b2dcb2b8c04d1729ff0f826cd1a0348
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.3/kubeseal-0.36.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:b72d5ed20fbb340b5086ced89edcc375c35d1b070b3859843b885a3bd8ae3988
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.3/kubeseal-0.36.3-linux-amd64.tar.gz
+    linux-amd64: sha256:3bf99e10e2e9d0e24e849d10502634198e40baecd2817d97c51ce5759965e4da
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.3/kubeseal-0.36.3-linux-arm.tar.gz
+    linux-arm: sha256:064bc7e8ea3d4bbebe0dbe3731f7efcd891e26fedfd49f3ff063ba7d7646d744
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.3/kubeseal-0.36.3-linux-arm64.tar.gz
+    linux-arm64: sha256:920ee98bd441b190677f162a8f0b2cd98fa07d640ca589d1871c52044506aaee
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.3/kubeseal-0.36.3-windows-amd64.tar.gz
+    windows-amd64: sha256:63ba614f780e7cafb88b6242e10125eb88ea6763d21b69ab6fd5fe2c5596db8a
+  '0.36.4':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.4/kubeseal-0.36.4-darwin-amd64.tar.gz
+    darwin-amd64: sha256:63cad033cb6f8ed76d4eaac58131e8c158f372b40131ebd364d967cee7fc97cc
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.4/kubeseal-0.36.4-darwin-arm64.tar.gz
+    darwin-arm64: sha256:e440ca30ff83d35bbb7dd3c570a64d7533489a177d061b24d7b015c33da61a5f
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.4/kubeseal-0.36.4-linux-amd64.tar.gz
+    linux-amd64: sha256:d905c7df095a3fbb0209780f3b65eb3f1bc394443d33784c1d79516391d9c5f7
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.4/kubeseal-0.36.4-linux-arm.tar.gz
+    linux-arm: sha256:a89c7b5314a982b1393f0e1003fb446f6f79d8a12cceb9be2fffcd223b3bd31c
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.4/kubeseal-0.36.4-linux-arm64.tar.gz
+    linux-arm64: sha256:847f96f0fa996a5b7f32c5979bf731cc318bb4e31dd65b621e5e98bbea41e2fc
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.4/kubeseal-0.36.4-windows-amd64.tar.gz
+    windows-amd64: sha256:1d466e59f57850a45b0a11885d43f289b26af40ad2aa2136f8a12743e033999a
+  '0.36.5':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.5/kubeseal-0.36.5-darwin-amd64.tar.gz
+    darwin-amd64: sha256:9e8ee1d5a7196226795eec6c54c5b7356562bbe224d1690646d14efd6dcb9964
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.5/kubeseal-0.36.5-darwin-arm64.tar.gz
+    darwin-arm64: sha256:21791c9d04503acb5a24dc3c1d8e83cc8b5f793c438ea863b7b71c698141a5d8
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.5/kubeseal-0.36.5-linux-amd64.tar.gz
+    linux-amd64: sha256:919d907702db10be0a0d5956d6748fa3095d14914cf59cd4ee76a4a5333af6b0
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.5/kubeseal-0.36.5-linux-arm.tar.gz
+    linux-arm: sha256:2151ec290d4a6cf5c837623a8300d58e4680e6d4beb5dbf38dc9c2d037dd3f28
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.5/kubeseal-0.36.5-linux-arm64.tar.gz
+    linux-arm64: sha256:17cc7597069b9c742589066fd790ccec180e20193dd075ad55368460a1142993
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.5/kubeseal-0.36.5-windows-amd64.tar.gz
+    windows-amd64: sha256:6b2ef4bb919b2d3a2d6f5afd6e66831d11fb73544fcd3b1e6359bac988d22193
+  '0.36.6':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.6/kubeseal-0.36.6-darwin-amd64.tar.gz
+    darwin-amd64: sha256:60a04d8ae11e412884df369a3e53905826d45c8e9229f37febd68b49ae754d75
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.6/kubeseal-0.36.6-darwin-arm64.tar.gz
+    darwin-arm64: sha256:bb6a1cdf2f6e2cf034018c83822b27332b1a14691a4c79c7540e679ca20252c0
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.6/kubeseal-0.36.6-linux-amd64.tar.gz
+    linux-amd64: sha256:9a091f92d56ae90e6df269294c556cf75b48fe50ebc09541a1e85732373a9893
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.6/kubeseal-0.36.6-linux-arm.tar.gz
+    linux-arm: sha256:daacf4b0c12a7c4c4dcd0c9b222d96518fb5c3c4869611b142aa9b7d4b06a96c
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.6/kubeseal-0.36.6-linux-arm64.tar.gz
+    linux-arm64: sha256:cd5fda90f545e2f0d256646552c6138d4abec1face3b2decd473f844eeb451c7
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.36.6/kubeseal-0.36.6-windows-amd64.tar.gz
+    windows-amd64: sha256:42a809bd1c5c8b335ba5a8956bee12d9ea66d4d3ecbc69b40094a44c9fc5e6e2
+  '0.37.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.37.0/kubeseal-0.37.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:d5ede08a317fed20a9bd69321682330ab1a905c76ae88faf74bda668adb3764e
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.37.0/kubeseal-0.37.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:8699c2b7ff606ec0bd83d2d4d017fa07869a11ffa9549a2420e13201377cf819
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.37.0/kubeseal-0.37.0-linux-amd64.tar.gz
+    linux-amd64: sha256:dd598209cc8b8398ce3234487609f5ba31f963a4547e8561f10739cb66a75262
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.37.0/kubeseal-0.37.0-linux-arm.tar.gz
+    linux-arm: sha256:7678fb2dd58f3e601ceb477f63bb65defbcf3de9924ba9dde34c95a8eafd1ad8
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.37.0/kubeseal-0.37.0-linux-arm64.tar.gz
+    linux-arm64: sha256:b25c791a91f7b1b2b4848e8efa6fc165ee985ef69a1f07a54972f33e69f1c648
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.37.0/kubeseal-0.37.0-windows-amd64.tar.gz
+    windows-amd64: sha256:02aeb04921cad58a5828062e1179c435511a91caca166a741d8012a6603820eb
+  '0.38.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.0/kubeseal-0.38.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:390f035af0acac37b28c73e76e4b34fde842f76c2b814117183d56232628f2c3
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.0/kubeseal-0.38.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:8b51b0583ac4514eb2f16f108470ac6243c9109224fcfbe4f64fa5de40716500
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.0/kubeseal-0.38.0-linux-amd64.tar.gz
+    linux-amd64: sha256:eba3e10c3cae8d9bb4e352f6fb8d3bbb4434db6ba77628b70e8e8c4f92163bc2
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.0/kubeseal-0.38.0-linux-arm.tar.gz
+    linux-arm: sha256:d7784949898c02a89c619d3b349be5457aa80fd2ed3d0759861c7319ec38d2d1
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.0/kubeseal-0.38.0-linux-arm64.tar.gz
+    linux-arm64: sha256:4083564b12b06726e82321f9af9d9beb7db1efc740b6b0896bf1a85a6579c0be
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.0/kubeseal-0.38.0-windows-amd64.tar.gz
+    windows-amd64: sha256:28f5a5c8b84383f9e4647f6d3cdd914648662348826f90ecb0db8d4e360fe13e
+  '0.38.1':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.1/kubeseal-0.38.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:0362446599c40206aa7fbdca5e48561796c16804f6bae32fd69159e9cc019b1a
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.1/kubeseal-0.38.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:c1103c48582a8d932fee2ab4153ec4fe099a98969eafd570b82f7de8ac1cac42
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.1/kubeseal-0.38.1-linux-amd64.tar.gz
+    linux-amd64: sha256:71791ebf0c26675927153e7c2a4418ae769db27084931d24dee2ac58a3c76c2d
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.1/kubeseal-0.38.1-linux-arm.tar.gz
+    linux-arm: sha256:83154bfb991483b1f283442122bd0a691a4200367e259ecfff6c576028caeb5d
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.1/kubeseal-0.38.1-linux-arm64.tar.gz
+    linux-arm64: sha256:4637aac2ee095d6555242cc1ad51f13b9dfcfee7db6b0a4cf4f5a1443309d05e
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.1/kubeseal-0.38.1-windows-amd64.tar.gz
+    windows-amd64: sha256:d632338a67465fb340180f66b684efc8f40cba3384b459544d4d893e2be44e94
+  '0.38.2':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.2/kubeseal-0.38.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:4ec4e0aa255d514091cc57be650a76956e52999786cdc0810a6175dffcd264ff
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.2/kubeseal-0.38.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:df8c1420a953cb01f3753fa506c64b57a4eaae8d15d6ad0d5a3f4b9674d2f2e2
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.2/kubeseal-0.38.2-linux-amd64.tar.gz
+    linux-amd64: sha256:eb990b1eed03b1c194d21225ae7bb7c0978b2c40b3e222572354dab7cfb08812
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.2/kubeseal-0.38.2-linux-arm.tar.gz
+    linux-arm: sha256:9555baa5346905b031adf8a223cf5e6a774b313f2c58947783bf2e6f3facb5d0
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.2/kubeseal-0.38.2-linux-arm64.tar.gz
+    linux-arm64: sha256:3535265360517b2e2ece20cef9c5ff85c83d691dfed20a982f6f2b15b7634b0c
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.2/kubeseal-0.38.2-windows-amd64.tar.gz
+    windows-amd64: sha256:ef8ee461a4119edeee9fa150bbd0f22ec10e02aafee9a6cb0d96f4e9c12f18e7
+  '0.38.3':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.3/kubeseal-0.38.3-darwin-amd64.tar.gz
+    darwin-amd64: sha256:3e0a10e7207f3821ce94041cbad18c6c1bc0ab28c478e04099cd41b177014fd8
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.3/kubeseal-0.38.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:2df3e84d5c16fb72ab18b10716f8e40928fa2d0fbe2a1fa79dbaa8fb2281a999
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.3/kubeseal-0.38.3-linux-amd64.tar.gz
+    linux-amd64: sha256:aa8bd25dac43963ee92278b269be2ec65172b8f5eeed5bd531322d33767ed3c2
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.3/kubeseal-0.38.3-linux-arm.tar.gz
+    linux-arm: sha256:05b1b6d14657a682e3be3fd9600f8fe1f75f0cbd8a22585dd5532059c7ff0552
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.3/kubeseal-0.38.3-linux-arm64.tar.gz
+    linux-arm64: sha256:a760ec5128859e3b5c318086656cf8d02ab5e9fee10c94d78d8f59d8bdba997f
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.3/kubeseal-0.38.3-windows-amd64.tar.gz
+    windows-amd64: sha256:53579e71b4ea2fb087f1cd141643437db85b8e729f089ac696da7dcf5b9de0d9
+  '0.38.4':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.4/kubeseal-0.38.4-darwin-amd64.tar.gz
+    darwin-amd64: sha256:209cb21da63f546f785499d04199dd5d39e8ef4934626207d8445c7ec3664f20
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.4/kubeseal-0.38.4-darwin-arm64.tar.gz
+    darwin-arm64: sha256:4fe9f8fbb6ec7ef27bf0f4014f2846f8b363ae787a31fc6ba9cbb00fd40fb66d
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.4/kubeseal-0.38.4-linux-amd64.tar.gz
+    linux-amd64: sha256:ab5ae808b0efcb167a825b6cf7f3a7c0034bd99a6301d78db2012da651a8c0b9
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.4/kubeseal-0.38.4-linux-arm.tar.gz
+    linux-arm: sha256:0c50100e38c6f2ce1f6e17008bbcbef425f52dd75ad7c2aa8a72c4efb687f9c2
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.4/kubeseal-0.38.4-linux-arm64.tar.gz
+    linux-arm64: sha256:bcc40ac15e29a21c270e2be8c62af29d4b01b9111ae667723e4b6d8e4009228b
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.38.4/kubeseal-0.38.4-windows-amd64.tar.gz
+    windows-amd64: sha256:a7cb5c78ebb53538862f86434c07626f3e1d0ec627abe9a78fa3a4ed87ecdc18
+  '0.39.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.0/kubeseal-0.39.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:0fbc40197f2006a93ed5230fc123c80213b603c06639f65e6e441ffbef9479e4
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.0/kubeseal-0.39.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:f1bae9e2dfc2bed75c88575c6616c843871a2514cf22ea1393c83922fc5af31c
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.0/kubeseal-0.39.0-linux-amd64.tar.gz
+    linux-amd64: sha256:9b5e1842de94bc6aa69fde365cefeeecb598f8fcc07a7ce90226e7a6d807370d
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.0/kubeseal-0.39.0-linux-arm.tar.gz
+    linux-arm: sha256:fd1c6bea42cf6f8b5be3067023895933ce2848d46dda640c6e8b465eb4b7b77b
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.0/kubeseal-0.39.0-linux-arm64.tar.gz
+    linux-arm64: sha256:79ce19cb7ac206eee456524d829defffdb8c95252fbededa9bd2198cbda33cac
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.0/kubeseal-0.39.0-windows-amd64.tar.gz
+    windows-amd64: sha256:66398dbb868ba997ac5c82057d483efe91ef80a4ed4822440a16ee5ca1bccc86
+  '0.39.1':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.1/kubeseal-0.39.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:ece1e36b371c5e236feccd69ff8b055ec9ae9e3647f72d632dbd5e51a252b437
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.1/kubeseal-0.39.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:b338e7efcc2b4ec54f4aa94ad80f508a1c76b4d722bde4d0d92d4b2c88bbe2df
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.1/kubeseal-0.39.1-linux-amd64.tar.gz
+    linux-amd64: sha256:785c8316370073426d6ce0b7e9e949bd7ba3709ef7f9e45a900aa07e5596db9c
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.1/kubeseal-0.39.1-linux-arm.tar.gz
+    linux-arm: sha256:5fd38fff7a3072c5a0ddd0eda24165e7a0ebffab82db53ca305d3764c45dcb69
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.1/kubeseal-0.39.1-linux-arm64.tar.gz
+    linux-arm64: sha256:e90e86c6319ff92410856a339f0dfeb88d0d5e351e144e0ed34c28e1d7ce477f
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.39.1/kubeseal-0.39.1-windows-amd64.tar.gz
+    windows-amd64: sha256:8b9559c1baa589e9f0908ce15dc1085c76ff21c371ab32b286c67e23f72aed7e
+  '0.40.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/kubeseal-0.40.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:e165574e647029a562de2471caff444e06b33119f9546679e69492cdc3c6137f
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/kubeseal-0.40.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:ec8a34b19ff8f1c1dee6fa09e13111b3007aa9ad08de1da28bd65cdc1eaecf93
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/kubeseal-0.40.0-linux-amd64.tar.gz
+    linux-amd64: sha256:9314c35916646e9d59c8f06b1314574b4e79c4d76f079433607ed7b697bb5eb7
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/kubeseal-0.40.0-linux-arm.tar.gz
+    linux-arm: sha256:19258ad92d11dc532ea9a2db6620899b563e192cbc72f27640475f51acc508a6
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/kubeseal-0.40.0-linux-arm64.tar.gz
+    linux-arm64: sha256:d82f01e9226d194ca7ebc13e3619edefd596b5b433582bcec3d5a8e8b1a03123
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.40.0/kubeseal-0.40.0-windows-amd64.tar.gz
+    windows-amd64: sha256:e43f3208b41709f69eea03059fcfe5688152543184ee0d7454f0e6d709466821
+  '0.41.0':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.0/kubeseal-0.41.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:3d26caa0818f0f4e56f37c9d14176f601178446dd5ffef1fd8cdd8e8d6a9ad65
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.0/kubeseal-0.41.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:cede7b674dc11c2bc3350fe703345e5ef849ae97b38f2ac51b94466127fa68ab
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.0/kubeseal-0.41.0-linux-amd64.tar.gz
+    linux-amd64: sha256:1776c825d05d293dfbff75526902973c8aef2baa33e36bcd20cf32f147c3c3d5
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.0/kubeseal-0.41.0-linux-arm.tar.gz
+    linux-arm: sha256:d1a92c1c88cf832892f9f0001563163cccb2650202c956599dda82230683e321
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.0/kubeseal-0.41.0-linux-arm64.tar.gz
+    linux-arm64: sha256:1f31a567af853a77fb5c3007b268dfa4cc4cb15ff4dc16a4fcca9536bea208d5
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.0/kubeseal-0.41.0-windows-amd64.tar.gz
+    windows-amd64: sha256:5dd3785e62eea916a01fc882d88c830aa5b3ae76c735a0bb87a07a06b78f2134
+  '0.41.1':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.1/kubeseal-0.41.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:faaa3a7da5a8d8d46755be1add839f698041968178beb6348e6ab6508935b6a6
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.1/kubeseal-0.41.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:32f9bf892b327ba6671fc967c0809d48267300afb7402758dd36f0f7d71e636d
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.1/kubeseal-0.41.1-linux-amd64.tar.gz
+    linux-amd64: sha256:f981491f7fe60eff263596be2b73e7c03367362d236701f8e35d09c827abb274
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.1/kubeseal-0.41.1-linux-arm.tar.gz
+    linux-arm: sha256:05f27e0a287ee2cd3fcda1b7309083475b60d80482f4d2f54f4ad547ddb47849
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.1/kubeseal-0.41.1-linux-arm64.tar.gz
+    linux-arm64: sha256:7dca73dbf926a7885201676b77cc266d13a77098462ca2bd32a80caad4642649
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.1/kubeseal-0.41.1-windows-amd64.tar.gz
+    windows-amd64: sha256:1a79a5c5cfc9a1d8d623ba90db98147b6ab233e2d3bfaf5258760ecdd89225d9
+  '0.41.2':
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/kubeseal-0.41.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:e0f74cde61699a33c6c3e35ffa0733e7aa6bbcfcd81dab7dbffaa3c98f6764eb
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/kubeseal-0.41.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:4f9ce57bb69c419f1a94e88e0d2d5755b395f7926e34d99bf91bc8e084e27ae4
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/kubeseal-0.41.2-linux-amd64.tar.gz
+    linux-amd64: sha256:666b5db6788ad1dedb56e2d97064e1cc3779aa77bbd6f4b56b62beeb1941ed79
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/kubeseal-0.41.2-linux-arm.tar.gz
+    linux-arm: sha256:54181e96eac6fea2396d0cd0b74ef48ddf5a9596cb6ff0994bb53e4367090af0
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/kubeseal-0.41.2-linux-arm64.tar.gz
+    linux-arm64: sha256:8a73c0b252f6c0e8752a7a749da51f55a6e99dc5603e3bd29ed3c00ff9e82db2
+    # https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.41.2/kubeseal-0.41.2-windows-amd64.tar.gz
+    windows-amd64: sha256:024375f645364b45fd543468885ed2b589fd3d04c721026e136605cebce58a3c
