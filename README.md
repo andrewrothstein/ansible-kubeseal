@@ -2,7 +2,7 @@ andrewrothstein.kubeseal
 =========
 ![Build Status](https://github.com/andrewrothstein/ansible-kubeseal/actions/workflows/build.yml/badge.svg)
 
-Installs Bitname Labs' [kubeseal for sealed secrets](https://github.com/bitnami-labs/sealed-secrets).
+Installs Bitnami Labs' [kubeseal for sealed secrets](https://github.com/bitnami-labs/sealed-secrets).
 
 Requirements
 ------------
